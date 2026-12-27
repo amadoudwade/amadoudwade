@@ -1,6 +1,6 @@
 # Amadou Doudou Wade
 
-Coordonnateur IT, Développeur Full Stack à Dakar, Sénégal
+IT Manager, Développeur Full Stack à Dakar, Sénégal
 
 Je conduis la transformation digitale d'un groupe de plusieurs filiales : analyser les processus, intégrer les bonnes solutions, développer les outils qui manquent.
 
